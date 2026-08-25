@@ -65,6 +65,18 @@ button { cursor: pointer; }
 .review-arrow:hover { color: #352923; background: #edcfae; transform: translateY(-2px); }
 .review-swap { animation: review-in 380ms ease both; }
 
+.badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  border-radius: 9999px;
+  padding: 0.3rem 0.75rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
 .map-art { background-image: radial-gradient(rgba(91, 73, 62, 0.22) 1px, transparent 1px); background-position: -6px -6px; background-size: 16px 16px; }
 .map-road { position: absolute; z-index: 1; height: 28px; background: #f8f3ed; box-shadow: 0 1px 0 rgba(81, 65, 54, 0.1), 0 0 0 7px rgba(247, 241, 234, 0.3); }
 .map-road-one { top: 35%; left: -8%; width: 120%; transform: rotate(-12deg); }
